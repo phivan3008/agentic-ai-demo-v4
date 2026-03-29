@@ -1,0 +1,19 @@
+# ==============================================================================
+#  Search Grounding Agentic Workflow — Dependencies
+# ==============================================================================
+#
+#  Install:  pip install -r requirements.txt
+# ==============================================================================
+
+# Core HTTP & Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# LangChain & LangGraph (Agentic Framework)
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.3.0
+langgraph>=0.2.0
+
+# Environment variable loading
+python-dotenv>=1.0.0
